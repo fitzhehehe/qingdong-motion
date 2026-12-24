@@ -1,0 +1,96 @@
+/* ==========================================================================
+   Qingdong Motion · shared design tokens
+   Dark values are the defaults; set data-theme="light" on <html> for light.
+   Components read the --qd-* and --qm-* variables below.
+   ========================================================================== */
+:root{
+  color-scheme: dark;
+  /* --qd-* tokens */
+  --qd-bg:#0b0c10;
+  --qd-surface:#15171e;
+  --qd-surface-2:#1b1e27;
+  --qd-line:rgba(255,255,255,.08);
+  --qd-line-2:rgba(255,255,255,.14);
+  --qd-text:#f2f3f7;
+  --qd-muted:#9aa0b2;
+  --qd-faint:#6b7185;
+  --qd-accent:#ff8a3d;
+  --qd-accent-2:#ffc46b;
+  --qd-accent-soft:rgba(255,138,61,.14);
+  --qd-on-accent:#1a1208;
+  --qd-ok:#4ade80;
+  --qd-info:#7cc4ff;
+  --qd-danger:#ff6b7a;
+  --qd-r-lg:20px;
+  --qd-r-md:14px;
+  --qd-r-sm:10px;
+  --qd-spring:cubic-bezier(.22,1.4,.36,1);
+  --qd-ease:cubic-bezier(.2,.8,.2,1);
+  --qd-font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --qd-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  /* --qm-* tokens */
+  --qm-bg:#0b0c10;
+  --qm-card:#15171e;
+  --qm-stage:#0f1117;
+  --qm-surface:#1b1e28;
+  --qm-surface-2:#222634;
+  --qm-border:rgba(255,255,255,.08);
+  --qm-border-strong:rgba(255,255,255,.14);
+  --qm-text:#f3f5f8;
+  --qm-muted:#8f96a6;
+  --qm-accent:#ff8a3d;
+  --qm-accent-2:#ffc46b;
+  --qm-accent-soft:rgba(255,138,61,.14);
+  --qm-accent-ring:rgba(255,138,61,.42);
+  --qm-success:#3dd68c;
+  --qm-success-soft:rgba(61,214,140,.14);
+  --qm-error:#ff6470;
+  --qm-error-soft:rgba(255,100,112,.14);
+  --qm-radius-card:20px;
+  --qm-radius-stage:14px;
+  --qm-radius-item:12px;
+  --qm-spring:cubic-bezier(.34,1.56,.64,1);
+  --qm-ease:cubic-bezier(.22,1,.36,1);
+  --qm-ease-out:cubic-bezier(.22,1,.36,1);
+  --qm-dur-micro:160ms;
+  --qm-dur-morph:280ms;
+  --qm-shadow-stack:0 10px 26px rgba(0,0,0,.36);
+  --qm-on-accent:#1a1208;
+  --qm-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  /* aliases used by some components */
+  --qm-text-muted:var(--qm-muted);
+  --qm-text-subtle:#6b7280;
+  --qm-danger:#ff6470;
+  --qm-surface-hover:#232734;
+  --qm-bounce:cubic-bezier(.34,1.56,.64,1);
+  --qm-smooth:cubic-bezier(.22,1,.36,1);
+}
+html[data-theme="light"]{
+  color-scheme: light;
+  --qd-bg:#f5f6f8; --qd-surface:#ffffff; --qd-surface-2:#f3f4f7;
+  --qd-line:rgba(15,18,28,.08); --qd-line-2:rgba(15,18,28,.14);
+  --qd-text:#14161f; --qd-muted:#5b6172; --qd-faint:#8a90a2;
+  --qd-accent:#e56a1a; --qd-accent-2:#f0a43a; --qd-accent-soft:rgba(229,106,26,.12);
+  --qd-on-accent:#1a1208;
+  --qm-bg:#f3f4f8; --qm-card:#fff; --qm-stage:#f7f8fb; --qm-surface:#fff; --qm-surface-2:#eef0f5;
+  --qm-border:rgba(15,23,42,.08); --qm-border-strong:rgba(15,23,42,.16);
+  --qm-text:#11131a; --qm-muted:#5d6475; --qm-accent:#e87224; --qm-accent-2:#f0a43b;
+  --qm-accent-soft:rgba(232,114,36,.12); --qm-accent-ring:rgba(232,114,36,.36);
+  --qm-success:#169c5b; --qm-success-soft:rgba(22,156,91,.12);
+  --qm-error:#d93848; --qm-error-soft:rgba(217,56,72,.12);
+  --qm-text-subtle:#8a90a2;
+  --qm-danger:#d93848;
+  --qm-surface-hover:#e6e8ee;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+
+/* Reduced motion: collapse animations and transitions; components stay usable. */
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+    transition-delay:0ms !important;
+  }
+}
