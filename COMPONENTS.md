@@ -1,19 +1,19 @@
 # Components
 
-All 147 components in Qingdong Motion, grouped by category. Each file is a self-contained HTML page: open it in a browser to try the component, then copy the marked markup, CSS and JavaScript into your project.
+All 151 components in Qingdong Motion, grouped by category. Each file is a self-contained HTML page: open it in a browser to try the component, then copy the marked markup, CSS and JavaScript into your project.
 
 | Category | Components |
 | --- | ---: |
 | [Buttons](#buttons) | 19 |
 | [Toggles](#toggles) | 15 |
-| [Cards](#cards) | 26 |
-| [Navigation](#nav) | 17 |
-| [Forms](#forms) | 20 |
+| [Cards](#cards) | 27 |
+| [Navigation](#nav) | 18 |
+| [Forms](#forms) | 21 |
 | [Feedback](#feedback) | 24 |
 | [Overlays](#overlays) | 11 |
-| [Text](#text) | 11 |
+| [Text](#text) | 12 |
 | [Backgrounds](#backgrounds) | 4 |
-| **Total** | **147** |
+| **Total** | **151** |
 
 ## Buttons
 
@@ -86,6 +86,7 @@ Cards, decks, stacks and pointer-driven card effects.
 | Flip Card 3D | A card that flips smoothly on the Y axis to reveal back-face details via click or keyboard. | [components/cards/flip-card-3d.html](components/cards/flip-card-3d.html) | [demo](https://qingdong-motion.pages.dev/components/flip-card-3d) |
 | Glow Trace Border | A dark surface framed by a continuous traveling glow highlight looping around the perimeter. | [components/cards/glow-trace-border.html](components/cards/glow-trace-border.html) | [demo](https://qingdong-motion.pages.dev/components/glow-trace-border) |
 | Hover Reveal Card | A media card whose caption overlay slides up on hover or focus with a soft fade. | [components/cards/hover-reveal-card.html](components/cards/hover-reveal-card.html) | [demo](https://qingdong-motion.pages.dev/components/hover-reveal-card) |
+| Interactive 3D Card Stack | Three rippled metallic cards fan out on hover, tilt in 3D with moving surface highlights, and pair with a morphing payment confirmation button. | [components/cards/metal-card-stack.html](components/cards/metal-card-stack.html) | [demo](https://qingdong-motion.pages.dev/components/metal-card-stack) |
 | Kanban Lift Card | Card that lifts with shadow while dragged between columns. | [components/cards/kanban-lift-card.html](components/cards/kanban-lift-card.html) | [demo](https://qingdong-motion.pages.dev/components/kanban-lift-card) |
 | Magnetic Cursor Dot | A custom cursor dot that scales toward interactive targets, pure vanilla, no libraries. | [components/cards/magnetic-cursor-dot.html](components/cards/magnetic-cursor-dot.html) | [demo](https://qingdong-motion.pages.dev/components/magnetic-cursor-dot) |
 | Parallax Tilt | A card that subtly tilts in 3D toward the pointer with a soft tracking light highlight. | [components/cards/parallax-tilt.html](components/cards/parallax-tilt.html) | [demo](https://qingdong-motion.pages.dev/components/parallax-tilt) |
@@ -115,6 +116,7 @@ Tabs, steppers, docks, breadcrumbs and reorderable lists.
 | Drag Reorder List | List rows with drag handles and animated gaps while reordering. | [components/nav/drag-reorder-list.html](components/nav/drag-reorder-list.html) | [demo](https://qingdong-motion.pages.dev/components/drag-reorder-list) |
 | Elastic Nav Pill | Nav where the active pill slides with elasticity. | [components/nav/elastic-nav-pill.html](components/nav/elastic-nav-pill.html) | [demo](https://qingdong-motion.pages.dev/components/elastic-nav-pill) |
 | Hover Icon Bar | Icon bar that expands labels beside icons on hover. | [components/nav/hover-icon-bar.html](components/nav/hover-icon-bar.html) | [demo](https://qingdong-motion.pages.dev/components/hover-icon-bar) |
+| Liquid Glass Navigation | A frosted glass pill nav with an elastic highlight that morphs smoothly into a live-filtering search bar. | [components/nav/liquid-glass-nav.html](components/nav/liquid-glass-nav.html) | [demo](https://qingdong-motion.pages.dev/components/liquid-glass-nav) |
 | Morph Search | A compact search icon that expands smoothly into a full input field and collapses on blur or Escape. | [components/nav/morph-search.html](components/nav/morph-search.html) | [demo](https://qingdong-motion.pages.dev/components/morph-search) |
 | Orbit Nav | A center hub surrounded by orbiting nav dots that expand into pills on hover or focus. | [components/nav/orbit-nav.html](components/nav/orbit-nav.html) | [demo](https://qingdong-motion.pages.dev/components/orbit-nav) |
 | Path Step Nav | Step dots stay linked by a path that draws forward as you advance and retracts when you go back. | [components/nav/path-step-nav.html](components/nav/path-step-nav.html) | [demo](https://qingdong-motion.pages.dev/components/path-step-nav) |
@@ -136,6 +138,7 @@ Inputs, sliders, uploads and multi-step forms.
 
 | Component | Description | File | Live demo |
 | --- | --- | --- | --- |
+| AI Dropzone Input | An AI prompt box with a breathing gradient border where dropped images stack briefly and fan out into an overlapping preview strip. | [components/forms/ai-dropzone-input.html](components/forms/ai-dropzone-input.html) | [demo](https://qingdong-motion.pages.dev/components/ai-dropzone-input) |
 | Arc Volume | Arc-shaped volume slider with a glowing fill, pointer drag, and arrow-key control. | [components/forms/arc-volume.html](components/forms/arc-volume.html) | [demo](https://qingdong-motion.pages.dev/components/arc-volume) |
 | Calendar Pick | A mini month grid where selecting a day springs a glowing highlight pill into place. | [components/forms/calendar-pick.html](components/forms/calendar-pick.html) | [demo](https://qingdong-motion.pages.dev/components/calendar-pick) |
 | Color Dropper | Eyedropper that samples a color and pops a swatch. | [components/forms/color-dropper.html](components/forms/color-dropper.html) | [demo](https://qingdong-motion.pages.dev/components/color-dropper) |
@@ -222,6 +225,7 @@ Text reveals, counters, marquees and rotating words.
 | Char Cascade | Each letter rises and fades in with a staggered delay, like a cascade of type. | [components/text/char-cascade.html](components/text/char-cascade.html) | [demo](https://qingdong-motion.pages.dev/components/char-cascade) |
 | Gradient Shine Text | Headline with a traveling gradient shine on hover. | [components/text/gradient-shine-text.html](components/text/gradient-shine-text.html) | [demo](https://qingdong-motion.pages.dev/components/gradient-shine-text) |
 | Infinite Marquee | A seamless horizontal ribbon with edge fade masks that pauses cleanly on hover or focus. | [components/text/infinite-marquee.html](components/text/infinite-marquee.html) | [demo](https://qingdong-motion.pages.dev/components/infinite-marquee) |
+| Liquid Metal Typography | Real-time zero-dependency WebGL2 GLSL shader typography with flowing molten specular highlights and four smooth-blending metallic materials. | [components/text/liquid-metal-type.html](components/text/liquid-metal-type.html) | [demo](https://qingdong-motion.pages.dev/components/liquid-metal-type) |
 | Scramble Decrypt | Glyphs scramble then resolve into the real phrase, like a decrypt reveal. | [components/text/scramble-decrypt.html](components/text/scramble-decrypt.html) | [demo](https://qingdong-motion.pages.dev/components/scramble-decrypt) |
 | Scribble Strike | Text struck through by a hand-drawn SVG scribble stroke on toggle. | [components/text/scribble-strike.html](components/text/scribble-strike.html) | [demo](https://qingdong-motion.pages.dev/components/scribble-strike) |
 | Stagger List | List rows cascade into view with staggered opacity, lift, and blur clearing, plus one-click replay. | [components/text/stagger-list.html](components/text/stagger-list.html) | [demo](https://qingdong-motion.pages.dev/components/stagger-list) |
